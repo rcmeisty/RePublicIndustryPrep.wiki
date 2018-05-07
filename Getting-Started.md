@@ -7,5 +7,8 @@
 3. Set up a basic HTML "About me" Website with XAMPP through the htdocs
 [https://www.youtube.com/watch?v=WRbZLSr8Hoc](https://www.youtube.com/watch?v=WRbZLSr8Hoc)
 
+4. Set up your GitHub:
+[https://www.youtube.com/watch?v=KOyKPlByeAw](https://www.youtube.com/watch?v=KOyKPlByeAw)
+
 4. Complete the following quiz:
 [https://goo.gl/forms/kc0T0htUz0HHusAd2](https://goo.gl/forms/kc0T0htUz0HHusAd2)
