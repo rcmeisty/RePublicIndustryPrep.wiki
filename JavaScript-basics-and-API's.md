@@ -1,0 +1,2 @@
+Use your RePublic login to complete EQ's 5, 6, and 7 of the Introduction to JavaScript Course:
+[https://platform.republiccs.org/course_51/unit_98/personalized](https://platform.republiccs.org/course_51/unit_98/personalized)
