@@ -14,4 +14,4 @@ For this task, watch the two videos below and get acquainted with how Firebase w
 For this task:
 1. Create a new pen on codepen.io. 
 2. Follow the instructions in [this video](https://www.youtube.com/watch?v=k1D0_wFlXgo) to set up your first Firebase database.
-3. Create a database that organizes contacts by Name, Last Name, and Phone Number. It should look like this:[https://ibb.co/mo8Wyn](CLICK HERE)
+3. Create a database that organizes contacts by Name, Last Name, and Phone Number. It should look like this: [CLICK HERE](https://ibb.co/mo8Wyn)
