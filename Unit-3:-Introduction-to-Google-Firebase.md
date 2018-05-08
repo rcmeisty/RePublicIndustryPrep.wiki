@@ -1,0 +1,1 @@
+For this unit, you will learn how to create a Google Firebase database, set it up with a web-based project, and learn to post to and read from the database.
