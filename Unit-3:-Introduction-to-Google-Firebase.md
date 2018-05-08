@@ -15,4 +15,4 @@ For this task:
 1. Create a new pen on codepen.io. 
 2. Follow the instructions in [this video](https://www.youtube.com/watch?v=k1D0_wFlXgo) to set up your first Firebase database.
 3. Create a database that organizes contacts by Name, Last Name, and Phone Number. It should look like this:
-`<img src="https://ibb.co/mo8Wyn">`
+![Database Imgage](https://ibb.co/mo8Wyn)
