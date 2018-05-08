@@ -8,3 +8,11 @@ For this task, watch the two videos below and get acquainted with how Firebase w
 [Firebase Realtime Databases](https://www.youtube.com/watch?v=U5aeM5dvUpA)
 
 [Click here](https://goo.gl/forms/UBOJuxwMmSAsNBdF3) to take this task's assessment
+
+## Task 2
+### Setting up your first Firebase Realtime Database
+For this task:
+1. Create a new pen on codepen.io. 
+2. Follow the instructions in [this video](https://www.youtube.com/watch?v=k1D0_wFlXgo) to set up your first Firebase database.
+3. Create a database that organizes contacts by Name, Last Name, and Phone Number. It should look like this:
+![](https://ibb.co/mo8Wyn)
