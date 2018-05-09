@@ -25,4 +25,4 @@ For this task:
 2. Click on "Project Overview" and then on "Add Firebase to your web App" to get the code to set up your firebase in codepen.
 3. Make sure you place the script with the src="" at the bottom of your HTML
 4. Place the firebase config variable and initialize code (inside of the <script></script> tags) into your JS section of your codepen. 
-5. Use the [following video](https://www.youtube.com/watch?v=noB98K6A0TY) to figure out how to get the database's contents into your program. You only need to be able to log all of your requested data 
+5. Use the [following video](https://www.youtube.com/watch?v=noB98K6A0TY) to figure out how to get the database's contents into your program. You only need to be able to log all of your requested data to the console.
