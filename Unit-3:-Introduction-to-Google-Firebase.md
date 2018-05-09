@@ -27,3 +27,10 @@ For this task:
 4. Place the firebase config variable and initialize code (inside of the <script></script> tags) into your JS section of your codepen. 
 5. Use the [following video](https://www.youtube.com/watch?v=noB98K6A0TY) to figure out how to get the database's contents into your program. You only need to be able to log all of your requested data to the console.
 6. Submit the link to your codepen through [the following form](https://docs.google.com/forms/d/e/1FAIpQLScQQzJkk8ugSngkum3ReeVOteapJ58QSXC533ilVc-bSYxNdQ/viewform?usp=sf_link)
+
+## Task 4
+### Displaying information to your page
+For this task:
+1. Fork your the codepen from Task 3 into a new pen.
+2. Instead of logging your information to the console, parse the objects returned from your database and display all of the contacts from your database onto a Bootstrap-styled table. [This video](https://www.youtube.com/watch?v=ifRtlP735yg) will help refresh your memory on how to do this.
+3. Once the information is displayed, copy the link your your codepen into [this form](https://docs.google.com/forms/d/e/1FAIpQLSf-L6lM_NctdKqaUh-9K65B8_Kvu_A-IeoC-908hPYegalwNQ/viewform?usp=sf_link).
