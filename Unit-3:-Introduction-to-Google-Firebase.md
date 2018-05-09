@@ -51,3 +51,9 @@ For this task:
   `});}`
 
 5. Check to make sure that any contact information you enter into your page actually posts to your database. Once it works, submit the link to the codepen in [this form](https://docs.google.com/forms/d/e/1FAIpQLSd1dw60ZStLMhT8fjmnhMM2nk8q664FbdMYh1XiCiMFmx-tCQ/viewform?usp=sf_link)
+
+## Task 6
+### Updating a current contact
+1. Fork your the codepen from Task 5 into a new pen.
+2. Let's imagine someone's phone number changed. Create a way for people to select a contact from the database, change their name or change their phone number. 
+3. For this task, you'll first need to create a dropdown of all of the contacts in your database. From that dropdown
