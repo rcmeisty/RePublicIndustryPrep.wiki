@@ -16,6 +16,7 @@ For this task:
 2. Make sure you select a Realtime database
 3. Create a database that organizes contacts by Name, Last Name, and Phone Number. It should look like this: [CLICK HERE](https://ibb.co/mo8Wyn)
 4. Create at least 5 contacts
+5. Take a screenshot of your database, upload it to [imgbb](https://imgbb.com/), and submit it through the following [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfdwzYUMYaob6-Aj6dfRn3uvY3bC_IQdlmNHwlrXEhfcqkAkA/viewform?usp=sf_link). Make sure that you expand at least one of your contacts is expanded fully the structure of your database can be seen.
 
 ## Task 3
 ### Making requests to the database
@@ -24,4 +25,4 @@ For this task:
 2. Click on "Project Overview" and then on "Add Firebase to your web App" to get the code to set up your firebase in codepen.
 3. Make sure you place the script with the src="" at the bottom of your HTML
 4. Place the firebase config variable and initialize code (inside of the <script></script> tags) into your JS section of your codepen. 
-5. Use the [following video](https://www.youtube.com/watch?v=noB98K6A0TY) to figure out how to get the database's contents 
+5. Use the [following video](https://www.youtube.com/watch?v=noB98K6A0TY) to figure out how to get the database's contents into your program. You only need to be able to log all of your 
