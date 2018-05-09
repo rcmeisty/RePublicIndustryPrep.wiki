@@ -4,12 +4,12 @@
 This is a course that prepares students for the 12th grade industry-ready CS course and helps students gain foundations in full-stack web development.
 
 ## Course Outline
-* Unit 1: Bootstrap + Github & IDE Basics
-* Unit 2: Simulated Project Environments + Workflows
-* Unit 3: VUE
-* Unit 4: Data Structures (Objects and arrays)
-* Unit 5: AJAX Requests + API's
-* Unit 6: Firebase + OAuth
+* Unit 1: Bootstrap 
+* Unit 2: Data Structures (Objects and arrays)
+* Unit 3: AJAX Requests + API's
+* Unit 4: Firebase + OAuth
+* Unit 5: VUE
+* Unit 6: Simulated Project Environments + Workflows
 * Unit 7: Django Auth
 * Unit 8: OPP (transversal)
 * Unit 9: Data Relationships (no ORM)
