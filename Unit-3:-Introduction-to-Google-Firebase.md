@@ -56,4 +56,6 @@ For this task:
 ### Updating a current contact
 1. Fork your the codepen from Task 5 into a new pen.
 2. Let's imagine someone's phone number changed. Create a way for people to select a contact from the database, change their name or change their phone number. 
-3. For this task, you'll first need to create a dropdown of all of the contacts in your database. From that dropdown
+3. For this task, you'll first need to create a dropdown of all of the contacts in your database.
+4. Populate that dropdown with the names of people in your database. 
+5. Create an option for people to choose whether to update their 
