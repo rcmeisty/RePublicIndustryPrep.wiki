@@ -41,4 +41,13 @@ For this task:
 1. Fork your the codepen from Task 4 into a new pen.
 2. Create three input boxes (one for first name, last name, and phone number respectively) on the page and give them id's.
 3. Make sure to create a button that stores all of the information from the input boxes into a variable
-4. Watch the following tutorial about how to post information to the database. Create a function that posts information to the database and then call that function within the submit button
+4. Watch the following tutorial about how to post information to the database. Create a function that posts information to the database and then call that function within the submit button to post to the database. Here is some reference code for how to post to a database:
+
+`function writeNewMessage(fName,lName,phone) {`
+  `firebase.database().ref('contacts/'+contacts.length).set({`
+    `firstName: fName,`
+    `lastName: lName,`
+    `phone: phone,`
+  `});}`
+
+5. Check to make sure that any contact information you enter into your page actually posts to your database. Once it works, submit the link to the codepen in [this form](https://docs.google.com/forms/d/e/1FAIpQLSd1dw60ZStLMhT8fjmnhMM2nk8q664FbdMYh1XiCiMFmx-tCQ/viewform?usp=sf_link)
