@@ -44,7 +44,7 @@ For this task:
 4. Watch the following tutorial about how to post information to the database. Create a function that posts information to the database and then call that function within the submit button to post to the database. Here is some reference code for how to post to a database:
 
 `function writeNewMessage(fName,lName,phone) {`
-  `firebase.database().ref('contacts/'+contacts.length).set({`
+  `firebase.database().ref('/'+contacts.length).set({`
     `firstName: fName,`
     `lastName: lName,`
     `phone: phone,`
