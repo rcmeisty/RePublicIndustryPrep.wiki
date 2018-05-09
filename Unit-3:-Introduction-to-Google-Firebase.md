@@ -32,5 +32,13 @@ For this task:
 ### Displaying information to your page
 For this task:
 1. Fork your the codepen from Task 3 into a new pen.
-2. Instead of logging your information to the console, parse the objects returned from your database and display all of the contacts from your database onto a Bootstrap-styled table. [This video](https://www.youtube.com/watch?v=ifRtlP735yg) will help refresh your memory on how to do this.
+2. Instead of logging your information to the console, parse the objects returned from your database and display all of the contacts from your database onto a Bootstrap-styled table. [This video](https://www.youtube.com/watch?v=HdFYtHJDGd8) will help refresh your memory on how to do this.
 3. Once the information is displayed, copy the link your your codepen into [this form](https://docs.google.com/forms/d/e/1FAIpQLSf-L6lM_NctdKqaUh-9K65B8_Kvu_A-IeoC-908hPYegalwNQ/viewform?usp=sf_link).
+
+## Task 5
+### Posting information to Firebase
+For this task:
+1. Fork your the codepen from Task 4 into a new pen.
+2. Create three input boxes (one for first name, last name, and phone number respectively) on the page and give them id's.
+3. Make sure to create a button that stores all of the information from the input boxes into a variable
+4. Watch the following tutorial about how to post information to the database. Create a function that posts information to the database and then call that function within the submit button
