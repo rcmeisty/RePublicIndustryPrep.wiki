@@ -26,3 +26,4 @@ For this task:
 3. Make sure you place the script with the src="" at the bottom of your HTML
 4. Place the firebase config variable and initialize code (inside of the <script></script> tags) into your JS section of your codepen. 
 5. Use the [following video](https://www.youtube.com/watch?v=noB98K6A0TY) to figure out how to get the database's contents into your program. You only need to be able to log all of your requested data to the console.
+6. Submit the link to your codepen through [the following form](https://docs.google.com/forms/d/e/1FAIpQLScQQzJkk8ugSngkum3ReeVOteapJ58QSXC533ilVc-bSYxNdQ/viewform?usp=sf_link)
