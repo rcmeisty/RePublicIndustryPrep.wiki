@@ -69,3 +69,11 @@ For this project, we want you to create a dictionary of at least 20 terms with t
 Also create input field for users to contribute to the database.
 
 As a bonus, figure out how to do automatic completion with terms.
+
+# Project 2
+### Create a chat app
+For this project, create a project where students are able to send messages from one user to another. The application must:
+1. Be able to choose which user you send a message to
+2. Display the chat between you and the user you've chosen
+
+As a bonus, figure out how to edit chats in the chat list.
