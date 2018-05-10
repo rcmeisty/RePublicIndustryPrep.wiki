@@ -11,7 +11,4 @@ This is a course that prepares students for the 12th grade industry-ready CS cou
 * Unit 5: VUE
 * Unit 6: OAuth + Server Functions
 * Unit 7: Intro to Django
-* Unit 8: OPP (transversal)
-* Unit 9: Data Relationships (no ORM)
-* Unit 10: MVC
-* Unit 11: Full Stack project VUE + Django Backend
+* Unit 8: Full Stack project VUE + Django Backend
