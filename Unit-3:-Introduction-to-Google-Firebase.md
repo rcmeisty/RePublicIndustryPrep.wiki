@@ -61,3 +61,7 @@ For this task:
 5. Create an option for the user to choose whether to update their name, last name, or phone number. 
 6. Create a function that updates the database with the information selected by the user. Use [this documentation](https://firebase.google.com/docs/database/web/read-and-write?authuser=1#update_specific_fields) as your guide.
 7. When you have finished, turn in the codepen link to your finished product [here](https://docs.google.com/forms/d/e/1FAIpQLSfwnUGLjogaQsOluI724vCnt7R2aAW0GBxLM4SFVm9IX961lA/viewform?usp=sf_link).
+
+## Project 1
+### Create a dictionary
+For this project, we want you to create a dictionary of at least 20 terms with their definitions or a dictionary that translates at least 20 terms and their translations in a foreign language. 
