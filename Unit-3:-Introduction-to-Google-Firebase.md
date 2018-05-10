@@ -64,4 +64,8 @@ For this task:
 
 # Project 1
 ### Create a dictionary
-For this project, we want you to create a dictionary of at least 20 terms with their definitions or a dictionary that translates at least 20 terms and their translations in a foreign language. 
+For this project, we want you to create a dictionary of at least 20 terms with their definitions or a dictionary that translates at least 20 terms and their translations in a foreign language. Make sure there is a search option for terms in English and in the foreign language if you make a foreign language dictionary. If it is a regular dictionary, just be able to search the regular word. 
+
+Also create input field for users to contribute to the database.
+
+As a bonus, figure out how to do automatic completion with terms.
