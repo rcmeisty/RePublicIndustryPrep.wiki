@@ -4,7 +4,8 @@
 ## Task 3: VUE CLI
 ## Task 4: Router
 ## Task 5: Firebase Cloud Functions
-## Task 6: OAuth in Firebase with VUE [Click here to see an example](https://www.youtube.com/watch?v=MdZCRP2uKdE)
+## Task 6: OAuth in Firebase with VUE 
+[Click here to see an example](https://www.youtube.com/watch?v=MdZCRP2uKdE)
 # Project 1: Ninja Smoothies
 # Project 2:Real-time Chat App
 # Project 3: Geo-Ninjas 
