@@ -1,6 +1,7 @@
 1. Watch the following video to understand how Visual Studio Code works: [https://platform.republiccs.org/course_51/unit_153/personalized](https://platform.republiccs.org/course_51/unit_153/personalized)
 
 2. Learn how to use XAMPP with the following resources:
+
 [Click here for the tutorial](https://www.1and1.com/digitalguide/server/tools/xampp-tutorial-create-your-own-local-test-server/)
 
 [Click here to see how to use XAMPP](https://www.youtube.com/watch?v=-2urYTtco88)
