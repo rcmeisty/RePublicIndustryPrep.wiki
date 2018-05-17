@@ -2,7 +2,8 @@
 
 2. Learn how to use XAMPP with the following resources:
 [Click here for the tutorial](https://www.1and1.com/digitalguide/server/tools/xampp-tutorial-create-your-own-local-test-server/)
-[Click here to see how to use XAMPP](https://www.1and1.com/digitalguide/server/tools/xampp-tutorial-create-your-own-local-test-server/)
+
+[Click here to see how to use XAMPP](https://www.youtube.com/watch?v=-2urYTtco88)
 
 3. Set up a basic HTML "About me" Website with XAMPP through the htdocs
 [https://www.youtube.com/watch?v=WRbZLSr8Hoc](https://www.youtube.com/watch?v=WRbZLSr8Hoc)
